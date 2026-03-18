@@ -1,44 +1,23 @@
 "use client";
 
-import Tabs from "@mui/material/Tabs";
-import Tab from "@mui/material/Tab";
-import Box from "@mui/material/Box";
-import { useState } from "react";
-import LoginForm from "./LoginForm";
-import RegisterForm from "./RegisterForm";
+import React from "react";
+import { Tabs, Tab, Box } from "@mui/material";
 
 export default function AuthTabs() {
-  // 🔹 Estado que controla qual aba está ativa
-  const [activeTab, setActiveTab] = useState("login");
+  const [value, setValue] = React.useState(0);
 
-  // 🔹 Função chamada quando troca de aba
-  const handleChange = (event: React.SyntheticEvent, newValue: string) => {
-    setActiveTab(newValue);
+  const handleChange = (event: React.SyntheticEvent, newValue: number) => {
+    setValue(newValue);
   };
 
   return (
     <Box sx={{ width: "100%" }}>
-      <Tabs
-        value={activeTab} // 🔹 Quem está ativo
-        onChange={handleChange} // 🔹 Função ao trocar
-        aria-label="auth tabs"
-        centered
-      >
-        <Tab label="Login" value="login" />
-        <Tab label="Register" value="register" />
+      <Tabs value={value} onChange={handleChange} aria-label="auth tabs">
+        <Tab label="Login" />
+        <Tab label="Signup" />
       </Tabs>
-
-      {activeTab === "login" && (
-        <Box sx={{ p: 3 }}>
-          <LoginForm />
-        </Box>
-      )}
-
-      {activeTab === "register" && (
-        <Box sx={{ p: 3 }}>
-          <RegisterForm />
-        </Box>
-      )}
+      {value === 0 && <Box p={3}>Login Form</Box>}
+      {value === 1 && <Box p={3}>Signup Form</Box>}
     </Box>
   );
 }
