@@ -1,36 +1,148 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💸 Financinho
 
-## Getting Started
+**Seu dinheirinho no lugar certo.**
 
-First, run the development server:
+O **Financinho** é uma aplicação web moderna de organização financeira pessoal, focada em simplicidade, clareza e experiência do usuário.
+A proposta é ajudar pessoas a entenderem melhor seu dinheiro, criarem hábitos financeiros saudáveis e alcançarem seus objetivos.
+
+---
+
+## 🚀 Visão do Produto
+
+O Financinho nasce com o objetivo de ser:
+
+- Simples o suficiente para qualquer pessoa usar
+- Poderoso o suficiente para evoluir com o usuário
+- Amigável e não intimidador (finanças sem complicação)
+- Escalável como produto SaaS
+
+---
+
+## ✨ Funcionalidades (MVP)
+
+- 🔐 Autenticação de usuários (login e registro)
+- 💰 Controle de receitas e despesas
+- 📊 Dashboard com visão geral financeira
+- 📂 Categorias personalizadas
+- 🎯 Metas financeiras
+- 📈 Gráficos de acompanhamento
+- 📅 Histórico de transações
+
+---
+
+## 🧠 Diferenciais
+
+- UX simples e intuitiva
+- Identidade amigável com mascote
+- Foco em educação financeira leve
+- Base pronta para expansão (SaaS)
+
+---
+
+## 🏗️ Tecnologias
+
+### Frontend
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- TailwindCSS v4
+- Material UI (MUI)
+- React Hook Form + Zod
+
+### Backend (em desenvolvimento)
+
+- NestJS
+- MongoDB
+- JWT Authentication
+
+---
+
+## 📁 Estrutura do Projeto
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+src/
+ ├── app/            # Rotas (App Router)
+ ├── components/     # Componentes reutilizáveis
+ ├── features/       # Domínios da aplicação
+ ├── services/       # Integração com API
+ ├── hooks/          # Hooks customizados
+ ├── store/          # Estado global
+ ├── types/          # Tipagens
+ └── lib/            # Utils e configs
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚙️ Rodando o projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# instalar dependências
+npm install
 
-## Learn More
+# rodar ambiente dev
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Acesse em:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+http://localhost:3000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🌍 Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+O frontend será hospedado na Vercel.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🔐 Segurança (planejado)
+
+- Autenticação com JWT
+- Hash de senha com bcrypt
+- Validação de dados com Zod
+- Proteção de rotas
+
+---
+
+## 💰 Monetização (futuro)
+
+- Plano gratuito com funcionalidades básicas
+- Plano premium com:
+  - Insights financeiros
+  - Exportação de relatórios
+  - Metas avançadas
+  - IA para sugestões financeiras
+
+---
+
+## 📈 Roadmap
+
+- [x] Setup inicial
+- [x] Tela de autenticação
+- [ ] Dashboard
+- [ ] CRUD de transações
+- [ ] Integração com backend
+- [ ] Metas financeiras
+- [ ] Deploy produção
+- [ ] Versão mobile
+
+---
+
+## 🧑‍💻 Autor
+
+Desenvolvido por **Caio Silva**
+
+---
+
+## 📌 Status
+
+🚧 Em desenvolvimento — MVP em construção
+
+---
+
+## 💡 Frase do produto
+
+> “Pequeno no nome, gigante no seu controle financeiro.”
